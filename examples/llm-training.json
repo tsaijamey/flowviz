@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    { "id": "corpus",    "icon": "mdi:web",              "label": "Web Corpus" },
+    { "id": "clean",     "icon": "mdi:broom",            "label": "Data Cleaning" },
+    { "id": "tokenize",  "icon": "mdi:puzzle",           "label": "Tokenizer" },
+    { "id": "pretrain",  "icon": "mdi:brain",            "label": "Pre-training" },
+    { "id": "sft",       "icon": "mdi:school",           "label": "SFT" },
+    { "id": "reward",    "icon": "mdi:trophy",           "label": "Reward Model" },
+    { "id": "rlhf",      "icon": "mdi:tune",             "label": "RLHF" },
+    { "id": "eval",      "icon": "mdi:chart-bar",        "label": "Evaluation" },
+    { "id": "deploy",    "icon": "mdi:rocket-launch",    "label": "Deployment" }
+  ],
+  "edges": [
+    { "from": "corpus",   "to": "clean" },
+    { "from": "clean",    "to": "tokenize" },
+    { "from": "tokenize", "to": "pretrain" },
+    { "from": "pretrain", "to": "sft" },
+    { "from": "sft",      "to": "reward" },
+    { "from": "sft",      "to": "rlhf" },
+    { "from": "reward",   "to": "rlhf" },
+    { "from": "rlhf",     "to": "eval" },
+    { "from": "eval",     "to": "deploy" }
+  ]
+}
