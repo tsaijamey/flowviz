@@ -1,0 +1,48 @@
+{
+  "name": "flowviz",
+  "version": "0.0.1",
+  "description": "JSON-in, SVG-out diagram framework with icon-first design",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "flowviz": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "diagram",
+    "svg",
+    "flowchart",
+    "icons",
+    "iconify"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@iconify-json/mdi": "^1.2.0",
+    "@iconify/utils": "^2.2.0",
+    "commander": "^13.0.0",
+    "elkjs": "^0.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "tsup": "^8.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
