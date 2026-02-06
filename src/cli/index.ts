@@ -7,7 +7,7 @@ import { ValidationError } from "../core/validate.js";
 const program = new Command();
 
 program
-  .name("flowviz")
+  .name("agent-flowviz")
   .description("JSON-in, SVG-out diagram framework with icon-first design")
   .version("0.0.1");
 
